@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.keystore
+*.jks
+*.apk
+H723-Remote.info
